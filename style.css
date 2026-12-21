@@ -143,7 +143,18 @@ h2 { margin: 0; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.08; letter-s
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
 }
-
+.avatar {
+  display: grid; place-items: center; width: 94px; height: 94px; margin: 8px 0 24px;
+  border: 1px solid var(--line); border-radius: 50%; background: var(--surface);
+  font-size: 1.65rem; font-weight: 600; letter-spacing: -.08em;
+  overflow: hidden;
+}
+.avatar img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
 
 /* Portfolio content components */
 .mission-copy { padding-left: 18px; border-left: 2px solid var(--line); }
