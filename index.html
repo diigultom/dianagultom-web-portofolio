@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Diana Gultom — Data Analyst portfolio. Turning operational data into meaningful insights.">
+  <meta name="description" content="Diana Gultom — Data Analyst portfolio. Turning operational data into meaningful insights to support better business decisions.">
   <meta name="theme-color" content="#ffffff">
   <title>Diana Gultom | Data Analyst</title>
   <link rel="stylesheet" href="style.css">
@@ -16,8 +16,8 @@
       <a href="#about">About</a>
       <a href="#education">Education</a>
       <a href="#experience">Experience</a>
-      <a href="#skills">Skills & Projects</a>
-      <a href="#credentials">Credentials</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
@@ -34,9 +34,7 @@
     <section class="hero section" id="home">
       <div class="hero-content reveal">
         <p class="eyebrow"><span class="status-dot"></span> OPERATIONS &amp; DATA</p>
-        <div class="avatar">
-  <img src="images/foto-diana.jpg" alt="Foto Diana Gultom">
-</div>
+        <div class="avatar" aria-label="Initial avatar DG">DG</div>
         <h1>Hi, I'm <span>Diana Gultom.</span></h1>
         <p class="hero-role">Data Analyst</p>
         <p class="hero-tagline">Turning operational data into meaningful insights to support better business decisions.</p>
@@ -53,6 +51,7 @@
       <div class="about-copy reveal">
         <p class="lead">An Administration and Operations professional with approximately 8 years of experience, primarily in the FMCG industry.</p>
         <p>Experienced in managing operational reports, monitoring budgets, processing business data, and supporting daily business operations. Currently transitioning into Data Analytics, with a focus on using Excel, SQL, and Python to transform raw data into meaningful insights and support data-driven decision-making.</p>
+        <p class="mission-copy">To apply my operations background to data analysis and help teams make better, data-driven decisions.</p>
         <div class="about-facts">
           <div><span class="fact-label">CURRENT FOCUS</span><strong>Data Analytics</strong></div>
           <div><span class="fact-label">BACKGROUND</span><strong>Administration &amp; Operations</strong></div>
@@ -66,10 +65,12 @@
         <p class="eyebrow">02 / EDUCATION</p>
         <h2>Learning journey<span>.</span></h2>
       </div>
-      <div class="empty-state reveal">
-        <span class="empty-mark" aria-hidden="true">＋</span>
-        <p>Education details have not been provided yet.</p>
-      </div>
+      <article class="detail-card reveal">
+        <div class="card-topline"><span class="fact-label">BACHELOR'S DEGREE</span><span class="date-label">Jun 2019 – Apr 2023</span></div>
+        <h3>Bachelor of Management</h3>
+        <p class="institution">Universitas Terbuka</p>
+        <p class="education-gpa">GPA: 3.61 / 4.00</p>
+      </article>
     </section>
 
     <section class="section content-section" id="experience">
@@ -77,46 +78,101 @@
         <p class="eyebrow">03 / EXPERIENCE</p>
         <h2>Where I've contributed<span>.</span></h2>
       </div>
-      <div class="experience-intro reveal">
+      <div class="experience-summary reveal">
         <span class="experience-number">~8</span>
         <div>
           <h3>Years in Administration &amp; Operations</h3>
-          <p>Professional experience primarily within the FMCG industry, including operational reporting, budget monitoring, business data processing, and day-to-day operations support.</p>
+          <p>Approximately 8 years of experience in Administration and Operations, primarily in the FMCG industry.</p>
         </div>
       </div>
-      <p class="section-note reveal">Individual role titles, company names, employment dates, and project-specific contributions have not been supplied in the portfolio form.</p>
+      <div class="timeline">
+        <article class="experience-card reveal">
+          <div class="card-topline"><span class="fact-label">OPERATIONS ADMINISTRATOR</span><span class="date-label">Aug 2024 – Oct 2026 · Onsite</span></div>
+          <h3>Operations Administrator, MD Corporate and MTC National Project</h3>
+          <p class="institution">PT Arina Multi Karya</p>
+          <p>Supported the need for accurate promotion tracking, sales reporting, and budget control across national MD Corporate and MTC projects.</p>
+          <ul>
+            <li>Monitored sales attendance and performance, maintained TNS regular pricing, tracked budget utilization and PO status, monitored national branding activities, and followed up on team timelines and targets.</li>
+            <li>Utilized the MFA system to manage SASA and MSBI promotion plans across the national Modern Trade scope, supporting promotion monitoring and reporting accuracy.</li>
+          </ul>
+        </article>
+        <article class="experience-card reveal">
+          <div class="card-topline"><span class="fact-label">ADMINISTRATIVE STAFF</span><span class="date-label">May 2018 – Aug 2024 · Onsite</span></div>
+          <h3>Administrative Staff</h3>
+          <p class="institution">PT Lion Super Indo</p>
+          <p>Supported daily store operations by ensuring accurate sales reporting, organized administrative records, effective staff scheduling, and timely stock replenishment.</p>
+          <ul>
+            <li>Prepared consolidated daily sales reports, recorded supplier invoices, maintained document archives, managed shift schedules across all divisions, corrected month-end attendance records, processed purchase orders to the distribution center, and adjusted POSM campaigns based on consumer behavior.</li>
+            <li>Utilized Microsoft Excel and HR Timesheet to manage sales reporting, attendance records, workforce scheduling, and administrative data.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
     <section class="section content-section" id="skills">
       <div class="section-heading reveal">
-        <p class="eyebrow">04 / SKILLS &amp; PROJECTS</p>
-        <h2>Tools &amp; things I'm exploring<span>.</span></h2>
+        <p class="eyebrow">04 / CORE SKILLS</p>
+        <h2>Tools &amp; capabilities<span>.</span></h2>
       </div>
       <div class="skills-wrap reveal">
         <div class="skill-group">
           <p class="fact-label">DATA &amp; ANALYTICS</p>
-          <div class="tag-list"><span>Excel</span><span>SQL</span><span>Python</span><span>Data Analytics</span></div>
+          <div class="tag-list">
+            <span>Data Cleaning &amp; Data Processing</span><span>Database Management using DBeaver</span>
+            <span>Microsoft Excel (Advanced Formulas)</span><span>Exploratory Data Analysis (EDA)</span>
+            <span>Data Validation &amp; Consolidation</span>
+          </div>
+        </div>
+        <div class="skill-group">
+          <p class="fact-label">AI TOOLS</p>
+          <div class="tag-list"><span>Generative AI Tools</span></div>
+        </div>
+        <div class="skill-group">
+          <p class="fact-label">TOOLS &amp; PLATFORMS</p>
+          <div class="tag-list"><span>PostgreSQL</span><span>DBeaver</span><span>Visual Studio Code</span><span>Microsoft Excel</span></div>
+        </div>
+        <div class="skill-group">
+          <p class="fact-label">SOFT SKILLS</p>
+          <div class="tag-list"><span>Analytical Thinking</span><span>Problem Solving</span><span>Attention to Detail</span><span>Communication &amp; Collaboration</span></div>
         </div>
       </div>
-      <div class="project-heading reveal">
-        <h3>Featured projects</h3>
-        <p class="section-note">Project details and public links have not been provided yet.</p>
-      </div>
-      <div class="project-empty reveal">
-        <span aria-hidden="true">↗</span>
-        <p>Projects will appear here when their descriptions, tools, outcomes, and sharing permissions are available.</p>
+      <div class="language-row reveal">
+        <span class="fact-label">LANGUAGES</span>
+        <p><strong>Bahasa Indonesia</strong> — Native <span class="language-separator">/</span> <strong>English</strong> — Conversational</p>
       </div>
     </section>
 
-    <section class="section content-section" id="credentials">
+    <section class="section content-section" id="projects">
       <div class="section-heading reveal">
-        <p class="eyebrow">05 / CREDENTIALS</p>
-        <h2>Awards &amp; certifications<span>.</span></h2>
+        <p class="eyebrow">05 / FEATURED PROJECT</p>
+        <h2>Turning questions into insights<span>.</span></h2>
       </div>
-      <div class="empty-state reveal">
-        <span class="empty-mark" aria-hidden="true">＋</span>
-        <p>No awards or certifications have been provided yet.</p>
-      </div>
+      <article class="project-card reveal">
+        <div class="project-meta"><span class="fact-label">NOV 2026</span><span class="project-type">E-COMMERCE · PAYMENT ANALYSIS</span></div>
+        <h3>Payment Leakage Analysis: HaloShop E-commerce</h3>
+        <p class="project-problem">About Rp11.3 million (16% of order value) was held in Pending and Cancelled orders.</p>
+        <div class="project-block">
+          <h4>Approach</h4>
+          <p>Cleaned and validated 150 transactions (Jan–Aug 2026), removing 8 duplicate IDs and merging product, branch, and sales tables. Ran EDA and Root Cause Analysis (Issue Tree, 5 Whys).</p>
+        </div>
+        <div class="project-block">
+          <h4>Key findings</h4>
+          <div class="metric-grid">
+            <div><strong>80.7%</strong><span>Payment Success Rate</span></div>
+            <div><strong>71.1%</strong><span>Bank Transfer Paid</span></div>
+            <div><strong>78.9%</strong><span>QRIS Paid</span></div>
+            <div><strong>88.6%</strong><span>Credit Card Paid</span></div>
+          </div>
+        </div>
+        <div class="project-block">
+          <h4>Recommendations</h4>
+          <p>Recommended automatic payment reminders, a 24-hour deadline, an A/B test design, and KPI monitoring to raise Payment Success Rate from 80.7% toward 100%.</p>
+        </div>
+        <div class="project-footer">
+          <div><span class="fact-label">TOOLS</span><p>Microsoft Excel</p></div>
+          <a class="text-link" href="https://lnkd.in/p/g9MjTCpB" target="_blank" rel="noopener noreferrer">View project preview <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
     </section>
 
     <section class="section contact-section" id="contact">
@@ -124,7 +180,12 @@
         <p class="eyebrow">06 / CONTACT</p>
         <h2>Have a data challenge<br>to explore<span>?</span></h2>
         <p>I'm interested in opportunities to grow and contribute through data and operational insights.</p>
-        <p class="section-note">Contact details have not been provided yet.</p>
+        <div class="contact-links">
+          <a class="button button-primary" href="mailto:diigultom@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://www.linkedin.com/in/digultom" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="https://diigultom.github.io/dianagultom-web-portofolio/" target="_blank" rel="noopener noreferrer">Portfolio site <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="email-line">diigultom@gmail.com</p>
       </div>
     </section>
   </main>
@@ -136,3 +197,4 @@
   </footer>
 </body>
 </html>
+
