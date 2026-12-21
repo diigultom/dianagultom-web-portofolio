@@ -142,23 +142,61 @@ h2 { margin: 0; font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.08; letter-s
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
   .reveal { opacity: 1; transform: none; }
-} 
-.avatar {
-  width: 140px;
-  height: 140px;
-  border-radius: 50%;
-  overflow: hidden;
-  padding: 0;
-  margin-left: auto;
-  margin-right: auto;
-  flex-shrink: 0;
 }
 
-.avatar img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center top;
-  border-radius: 50%;
-  display: block;
+
+/* Portfolio content components */
+.mission-copy { padding-left: 18px; border-left: 2px solid var(--line); }
+.detail-card, .experience-card, .project-card {
+  padding: 30px; border: 1px solid var(--line); border-radius: 18px;
+  background: var(--bg);
+}
+.card-topline, .project-meta {
+  display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+}
+.date-label, .project-type { color: var(--muted); font-size: .72rem; }
+.detail-card h3, .experience-card h3, .project-card h3 {
+  margin: 12px 0 5px; font-size: clamp(1.2rem, 2.5vw, 1.65rem); letter-spacing: -.04em;
+}
+.institution { margin: 0 0 14px; color: var(--muted); font-weight: 600; }
+.education-gpa { margin: 18px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: .88rem; }
+.experience-summary {
+  display: flex; align-items: center; gap: 34px; padding: 28px 0;
+  border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.experience-summary h3 { margin: 0 0 8px; font-size: 1.2rem; }
+.experience-summary p, .experience-card p, .experience-card li,
+.project-card p { color: var(--muted); font-size: .9rem; }
+.experience-summary p { margin: 0; }
+.timeline { display: grid; gap: 18px; margin-top: 22px; }
+.experience-card ul { padding-left: 20px; margin-bottom: 0; }
+.experience-card li + li { margin-top: 9px; }
+.language-row { display: flex; align-items: baseline; gap: 28px; flex-wrap: wrap; margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--line); }
+.language-row p { margin: 0; color: var(--muted); font-size: .88rem; }
+.language-row strong { color: var(--text); }
+.language-separator { padding: 0 10px; color: var(--line); }
+.project-card { padding: clamp(24px, 4vw, 42px); }
+.project-card h3 { margin: 18px 0; font-size: clamp(1.7rem, 4vw, 2.7rem); max-width: 760px; }
+.project-problem { max-width: 720px; font-size: 1.1rem !important; color: var(--text) !important; }
+.project-block { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+.project-block h4 { margin: 0 0 9px; font-size: .9rem; }
+.project-block p { margin: 0; }
+.metric-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.metric-grid div { display: flex; flex-direction: column; gap: 4px; padding: 16px; background: var(--surface); border-radius: 12px; }
+.metric-grid strong { font-size: clamp(1.4rem, 3vw, 2rem); letter-spacing: -.05em; }
+.metric-grid span { color: var(--muted); font-size: .72rem; }
+.project-footer { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+.project-footer p { margin: 6px 0 0; }
+.text-link { display: inline-flex; gap: 9px; align-items: center; color: var(--text); font-size: .85rem; font-weight: 600; border-bottom: 1px solid var(--muted); padding-bottom: 4px; }
+.text-link:hover { opacity: .65; }
+.contact-links { display: flex; align-items: center; justify-content: center; gap: 24px; flex-wrap: wrap; margin-top: 28px; }
+.email-line { font-size: .8rem !important; letter-spacing: .02em; }
+@media (max-width: 767px) {
+  .detail-card, .experience-card { padding: 22px; }
+  .experience-summary { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .metric-grid { grid-template-columns: repeat(2, 1fr); }
+  .contact-links { flex-direction: column; gap: 18px; }
+}
+@media (max-width: 400px) {
+  .metric-grid div { padding: 12px; }
 }
